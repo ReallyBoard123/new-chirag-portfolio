@@ -1,0 +1,16 @@
+---
+import Contact from "@/components/forms/Contact.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import type { AstroSeoProps } from "@astrolib/seo";
+
+const seo: AstroSeoProps = {
+	title: "Contact Chirag Singal - Interdisciplinary Consulting & Research Services",
+	description:
+		"Get in touch with Chirag Singal to discuss how psychology, education, and technology can work together for your project. Available for consulting and collaboration.",
+	canonical: "https://chirag-singal-portfolio.vercel.app/contact/",
+};
+---
+
+<BaseLayout seo={seo}>
+	<Contact />
+</BaseLayout>
